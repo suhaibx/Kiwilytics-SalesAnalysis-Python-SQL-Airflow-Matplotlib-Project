@@ -1,0 +1,2 @@
+# Kiwilytics-SalesAnalysis-Python-SQL-Airflow-Matplotlib-Project
+etail Database: Data Modeling Project This project focuses on the design and documentation of a relational database schema for a retail business. The goal is to create a clean, organized, and scalable data model (ERD) that accurately represents the business's core entities and their relationships. Project Objective The primary objective of this
